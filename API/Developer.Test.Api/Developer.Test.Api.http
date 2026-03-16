@@ -1,0 +1,6 @@
+@Developer.Test.Api_HostAddress = http://localhost:5224
+
+GET {{Developer.Test.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

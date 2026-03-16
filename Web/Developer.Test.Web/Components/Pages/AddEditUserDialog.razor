@@ -1,0 +1,25 @@
+﻿<MudDialog>
+    <TitleContent>
+        @Title
+    </TitleContent>
+    <DialogContent>
+        <MudGrid>
+            <MudItem xs="12" sm="12">
+                <MudPaper Class="pa-4">
+                    <MudForm @ref="_form" Model="@User" Validation="@(ValidationRules.ValidateValue)">
+                        <MudTextField T="string" Label="Name" Required="true" @bind-Value="User.Name"
+                                      For="@(() => User.Name)" />
+                        <MudTextField T="string" Label="Surname" Required="true" @bind-Value="User.Surname"
+                                      For="@(() => User.Surname)" />
+                        <MudTextField T="string" Label="Cellphone Number" Required="true" @bind-Value="User.CellPhoneNumber"
+                                      For="@(() => User.CellPhoneNumber)" />
+                    </MudForm>
+                </MudPaper>
+            </MudItem>
+        </MudGrid>
+    </DialogContent>
+    <DialogActions>
+        <MudButton OnClick="Cancel">Cancel</MudButton>
+        <MudButton Variant="Variant.Filled" Color="Color.Primary" OnClick="Submit">Submit</MudButton>
+    </DialogActions>
+</MudDialog>

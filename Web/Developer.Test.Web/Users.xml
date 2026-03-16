@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<User>
+  <User>
+    <Id>ec0961f5-6c17-4172-b044-2509df2865d5</Id>
+    <Name>john</Name>
+    <Surname>doe</Surname>
+    <CellPhoneNumber>0712324354</CellPhoneNumber>
+  </User>
+  <User>
+    <Id>1e1c2f3c-eced-457d-b926-7b23b5ae2941</Id>
+    <Name>janes</Name>
+    <Surname>doe</Surname>
+    <CellPhoneNumber>0712345678</CellPhoneNumber>
+  </User>
+</User>

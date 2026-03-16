@@ -1,0 +1,49 @@
+﻿@page "/"
+@using Developer.Test.Web.Models
+@rendermode InteractiveServer
+
+
+
+<PageTitle>Home</PageTitle>
+<h1>Hello, world!</h1>
+
+<hr/>
+
+<MudTable T="User" ServerData="ServerReload" Dense="true" Hover="true" @ref="table">
+    <ToolBarContent>
+        <MudText Typo="Typo.h6">Users</MudText>
+        <MudButton @onclick="@(()=>OpenDialogAsync(Guid.Empty))"
+                   Variant="Variant.Filled"
+                   Color="Color.Primary">
+            Add User
+        </MudButton>
+    </ToolBarContent>
+    <HeaderContent>
+        <MudTh>Name</MudTh>
+        <MudTh>Surname</MudTh>
+        <MudTh>Cellphone Number</MudTh>
+        <MudTh>options</MudTh>
+
+    </HeaderContent>
+    <RowTemplate>
+        <MudTd DataLabel="Name">@context.Name</MudTd>
+        <MudTd DataLabel="Surname">@context.Surname</MudTd>
+        <MudTd DataLabel="CellPhoneNumber">@context.CellPhoneNumber</MudTd>
+        <MudTd DataLabel="ptions">
+
+            <MudIconButton Icon="@Icons.Material.Filled.Edit" aria-label="edit"
+            @onclick="@(()=>OpenDialogAsync(context.Id))"/>
+            <MudIconButton Icon="@Icons.Material.Filled.Delete" aria-label="delete"
+            @onclick="@(()=>RemoveUser(context.Id))"/>
+        </MudTd>
+    </RowTemplate>
+    <NoRecordsContent>
+        <MudText>No matching records found</MudText>
+    </NoRecordsContent>
+    <LoadingContent>
+        <MudText>Loading...</MudText>
+    </LoadingContent>
+    <PagerContent>
+        <MudTablePager />
+    </PagerContent>
+</MudTable>

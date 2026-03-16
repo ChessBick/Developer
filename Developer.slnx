@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/API/">
+    <Project Path="API/Developer.Test.Api/Developer.Test.Api.csproj" />
+  </Folder>
+  <Folder Name="/Console/">
+    <Project Path="Developer.StringCalculator/Developer.StringCalculator.csproj" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="Tests/Developer.Tests.UnitTest/Developer.Tests.UnitTest.csproj" />
+  </Folder>
+  <Folder Name="/Web/">
+    <Project Path="Web/Developer.Test.Web/Developer.Test.Web.csproj" />
+  </Folder>
+</Solution>
